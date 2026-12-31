@@ -43,7 +43,14 @@
       ]
     },
     {
-      "source": "/maintenance(?:\\.html)?",
+      "source": "/maintenance",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/maintenance.html",
       "headers": [
         { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate" },
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
@@ -52,7 +59,7 @@
   ],
   "redirects": [
     {
-      "source": "/((?!maintenance(?:\\.html)?$|robots\\.txt$).*)",
+      "source": "/((?!maintenance$|maintenance\\.html$|robots\\.txt$).*)",
       "destination": "/maintenance",
       "permanent": false
     }
