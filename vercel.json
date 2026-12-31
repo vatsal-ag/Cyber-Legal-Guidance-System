@@ -41,6 +41,20 @@
         { "key": "Content-Type", "value": "application/json; charset=utf-8" },
         { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
       ]
+    },
+    {
+      "source": "/maintenance(?:\\.html)?",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/((?!maintenance(?:\\.html)?$|robots\\.txt$).*)",
+      "destination": "/maintenance",
+      "permanent": false
     }
   ],
   "rewrites": [

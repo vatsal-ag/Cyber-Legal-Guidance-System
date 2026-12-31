@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta http-equiv="X-Content-Type-Options" content="nosniff"/>
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; connect-src 'self' data:; object-src 'none'; base-uri 'self';"/>
+
+<title>Scheduled Maintenance | National Cyber Legal Guidance System</title>
+<meta name="description" content="The National Cyber Legal Guidance System is temporarily undergoing scheduled maintenance. For urgent cyber fraud assistance, call 1930 or visit cybercrime.gov.in."/>
+<meta name="robots" content="noindex, nofollow"/>
+
+<!-- Crisp Sovereign SVG Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230e2442' d='M16 2L4 7v9c0 8.84 5.16 17.16 12 19 6.84-1.84 12-10.16 12-19V7L16 2z'/%3E%3Cpath fill='%23c26100' d='M16 7l8 3.5v5.5c0 5.89-3.44 11.44-8 12.67-4.56-1.23-8-6.78-8-12.67V10.5L16 7z'/%3E%3Cpath fill='%23ffffff' d='M15 11h2v5h-2zm0 7h2v2h-2z'/%3E%3C/svg%3E"/>
+
+<!-- Geist & Geist Mono Typography -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --primary-navy: #0e2442;
+    --navy-surface: #f4f7fb;
+    --saffron-gold: #c26100;
+    --saffron-bg: #fff7ed;
+    --saffron-border: #fed7aa;
+    --bg-page: #f8fafc;
+    --bg-card: #ffffff;
+    --border-card: #e2e8f0;
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --tiranga-saffron: #FF671F;
+    --tiranga-white: #FFFFFF;
+    --tiranga-green: #046A38;
+    --danger-bg: #fef2f2;
+    --danger-border: #fecaca;
+    --danger-text: #991b1b;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary-navy: #60a5fa;
+      --navy-surface: #1e293b;
+      --saffron-gold: #fb923c;
+      --saffron-bg: rgba(251, 146, 60, 0.1);
+      --saffron-border: rgba(251, 146, 60, 0.35);
+      --bg-page: #090e17;
+      --bg-card: #111827;
+      --border-card: #283548;
+      --text-primary: #f9fafb;
+      --text-secondary: #e5e7eb;
+      --text-muted: #9ca3af;
+      --danger-bg: rgba(239, 68, 68, 0.12);
+      --danger-border: rgba(239, 68, 68, 0.35);
+      --danger-text: #fca5a5;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    line-height: 1.6;
+    letter-spacing: -0.011em;
+  }
+
+  .tiranga-stripe {
+    height: 4px;
+    background: linear-gradient(90deg, var(--tiranga-saffron) 33.3%, var(--tiranga-white) 33.3%, var(--tiranga-white) 66.6%, var(--tiranga-green) 66.6%);
+    width: 100%;
+  }
+
+  .header-bar {
+    padding: 14px 24px;
+    border-bottom: 1px solid var(--border-card);
+    background: var(--bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .header-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+  }
+  .status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--saffron-gold);
+    background: var(--saffron-bg);
+    border: 1px solid var(--saffron-border);
+    padding: 4px 10px;
+    border-radius: 9999px;
+    text-transform: uppercase;
+  }
+  .pulse-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--saffron-gold);
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.85); }
+  }
+
+  .main-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 14px;
+    padding: 44px 36px;
+    max-width: 620px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 28px -6px rgba(14, 36, 66, 0.1);
+  }
+
+  .icon-wrap {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    border-radius: 16px;
+    background: var(--saffron-bg);
+    border: 1px solid var(--saffron-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .badge-code {
+    display: inline-block;
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--saffron-gold);
+    background: var(--navy-surface);
+    padding: 4px 14px;
+    border-radius: 9999px;
+    border: 1px solid var(--border-card);
+    margin-bottom: 18px;
+    letter-spacing: 0.04em;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    letter-spacing: -0.025em;
+    margin-bottom: 12px;
+  }
+
+  .lead {
+    font-size: 0.96rem;
+    color: var(--text-secondary);
+    max-width: 52ch;
+    margin: 0 auto 12px;
+    line-height: 1.65;
+  }
+
+  .lead-hi {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    max-width: 52ch;
+    margin: 0 auto 28px;
+    line-height: 1.6;
+  }
+
+  .emergency-box {
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 24px;
+    text-align: left;
+  }
+  .emergency-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--danger-text);
+    margin-bottom: 6px;
+  }
+  .emergency-body {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .emergency-body strong {
+    color: var(--text-primary);
+  }
+  .emergency-body a {
+    color: var(--primary-navy);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+
+  .btn-primary {
+    background: #0e2442;
+    color: #ffffff;
+    border: 1px solid #0e2442;
+  }
+  .btn-primary:hover { background: #163660; }
+
+  .btn-secondary {
+    background: var(--navy-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-card);
+  }
+  .btn-secondary:hover { background: var(--border-card); }
+
+  .footer {
+    padding: 16px 24px;
+    border-top: 1px solid var(--border-card);
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    text-align: center;
+  }
+
+  @media (max-width: 540px) {
+    .card { padding: 30px 20px; }
+    h1 { font-size: 1.45rem; }
+    .header-bar { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<div class="tiranga-stripe"></div>
+
+<header class="header-bar">
+  <div class="header-brand">
+    <svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="#0e2442" d="M16 2L4 7v9c0 8.84 5.16 17.16 12 19 6.84-1.84 12-10.16 12-19V7L16 2z"/>
+      <path fill="#c26100" d="M16 7l8 3.5v5.5c0 5.89-3.44 11.44-8 12.67-4.56-1.23-8-6.78-8-12.67V10.5L16 7z"/>
+      <path fill="#ffffff" d="M15 11h2v5h-2zm0 7h2v2h-2z"/>
+    </svg>
+    <div class="header-title">National Cyber Legal Guidance System</div>
+  </div>
+  <div class="status-pill"><span class="pulse-dot"></span> Maintenance Active</div>
+</header>
+
+<main class="main-container">
+  <div class="card">
+    <div class="icon-wrap" aria-hidden="true">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <path d="M12 8v4"/>
+        <path d="M12 16h.01"/>
+      </svg>
+    </div>
+
+    <div class="badge-code">HTTP 503 — SCHEDULED MAINTENANCE</div>
+    <h1>We&rsquo;ll Be Back Shortly</h1>
+    <p class="lead">
+      The Cyber Legal Guidance System and Officials Investigation Portal are temporarily offline for scheduled maintenance and upgrades. Please check back soon.
+    </p>
+    <p class="lead-hi">
+      साइबर कानूनी मार्गदर्शन प्रणाली और अधिकारी पोर्टल अस्थायी रूप से रखरखाव के लिए बंद हैं। कृपया थोड़ी देर बाद पुनः प्रयास करें।
+    </p>
+
+    <div class="emergency-box">
+      <div class="emergency-title">Need Urgent Cyber Crime Assistance?</div>
+      <div class="emergency-body">
+        If you have suffered financial fraud or a digital arrest emergency, do not wait:<br/>
+        &bull; Call the <strong>National Cyber Crime Helpline: <a href="tel:1930">1930</a></strong> (24&times;7)<br/>
+        &bull; File directly at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Visit Official Portal (cybercrime.gov.in)
+      </a>
+      <button type="button" class="btn btn-secondary" onclick="window.location.href='/'">
+        Retry
+      </button>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  National Cyber Legal Guidance System &bull; Scheduled Maintenance Notice
+</footer>
+
+</body>
+</html>
